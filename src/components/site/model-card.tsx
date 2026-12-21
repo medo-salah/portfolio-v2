@@ -88,7 +88,7 @@ export function ModelCard() {
             </div>
             <div className="pl-6">
               <Key>gpa</Key>
-              <Dim>:</Dim> <Str>3.50 / 4.00</Str>
+              <Dim>:</Dim> <Str>3.4807 / 4.00</Str>
             </div>
             <div>
               <Key>known_limitations</Key>
