@@ -73,6 +73,19 @@ export function Hero() {
               </a>
               <SocialLinks className="ml-1" />
             </motion.div>
+
+            <motion.p
+              {...anim(0.4)}
+              className="mt-7 max-w-xl text-[13px] leading-relaxed text-muted-foreground"
+            >
+              <span className="label-mono mr-2 text-primary">Latest case study</span>
+              FactoryPulse streams <span className="text-foreground">560,000 events/sec</span> at
+              the edge, and its deterministic rules score F1 0.90 — ahead of the best ML model at
+              0.86.{" "}
+              <a href="#projects" className="link-underline text-foreground">
+                Read the case study
+              </a>
+            </motion.p>
           </div>
 
           <motion.div
