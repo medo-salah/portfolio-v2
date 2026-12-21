@@ -15,13 +15,13 @@ export const profile = {
   about: [
     "I'm a data scientist and ML engineer based in Alexandria, Egypt. My work sits at the intersection of research and engineering: I care as much about leakage-free validation and statistical rigor as I do about Kafka pipelines, Docker images, and clean REST APIs.",
     "Over the past few years I've built a streaming manufacturing analytics platform processing ~560K events per second at the edge, an MCP-based agent system with a deterministic verification layer, a Transformer/Bi-LSTM trading model for EGX and Tadawul stocks, and an ICAO-compliant passport OCR pipeline. I recently completed field training in data science and AI engineering at Comply Market, where I contributed an AI agent integrated into the company website.",
-    "I hold a B.Sc. in Computing and Data Science from Alexandria University (GPA 3.50/4.00) and AWS and Cisco certifications. Outside of work, I've spent 12 years with the Saint Vincent Miami Scouts, where I lead a group of 40 members.",
+    "I hold a B.Sc. in Computing and Data Science from Alexandria University (GPA 3.4807/4.00, Very Good) and AWS and Cisco certifications. Outside of work, I've spent 12 years with the Saint Vincent Miami Scouts, where I lead a group of 40 members.",
   ],
   stats: [
     { value: "560K", label: "events/sec edge benchmark", note: "FactoryPulse C++ engine" },
     { value: "401", label: "automated tests passing", note: "Threadback verification suite" },
     { value: "9", label: "MCP domain tools", note: "Threadback agent system" },
-    { value: "3.50", label: "GPA / 4.00", note: "B.Sc. Computing & Data Science" },
+    { value: "3.4807", label: "GPA / 4.00", note: "B.Sc. Computing & Data Science" },
   ],
   languages: [
     { name: "Arabic", level: "Native" },
@@ -342,7 +342,7 @@ export const education: Education = {
   institution: "Faculty of Computers and Data Science, Alexandria University",
   period: "Sep 2022 — Jun 2026",
   detail:
-    "GPA 3.50 / 4.00. Relevant coursework: Machine Learning, Artificial Intelligence, Data Mining, Database Systems, Cloud Computing, Data Structures, Algorithms, Operating Systems, Computer Networks, Web Development.",
+    "GPA 3.4807 / 4.00 (Very Good). Relevant coursework: Machine Learning, Artificial Intelligence, Data Mining, Database Systems, Cloud Computing, Data Structures, Algorithms, Operating Systems, Computer Networks, Web Development.",
 };
 
 export type Credential = {
