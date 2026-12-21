@@ -12,7 +12,7 @@ export function Education() {
         <div className="md:grid md:grid-cols-12 md:gap-10">
           {/* Degree */}
           <Reveal className="md:col-span-5">
-            <div className="rounded-xl border border-border bg-card p-6 shadow-soft md:p-8">
+            <div className="rounded-xl border border-border bg-card p-6 shadow-soft transition-all duration-300 hover:-translate-y-0.5 hover:border-primary/30 hover:shadow-lift md:p-8">
               <div className="flex items-center gap-3">
                 <GraduationCap className="h-5 w-5 text-primary" />
                 <span className="label-mono text-muted-foreground">{education.period}</span>

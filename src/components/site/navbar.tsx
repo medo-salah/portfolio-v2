@@ -82,12 +82,12 @@ export function Navbar() {
       </div>
       {/* Mobile inline links row */}
       <div className="md:hidden border-t border-border/60 bg-background/85 backdrop-blur-md">
-        <div className="mx-auto flex max-w-5xl items-center gap-5 overflow-x-auto px-5 py-2.5">
+        <div className="mx-auto flex max-w-5xl flex-wrap items-center justify-between gap-x-4 gap-y-1 px-5 py-2.5">
           {navLinks.map((link) => (
             <a
               key={link.href}
               href={link.href}
-              className="label-mono whitespace-nowrap text-muted-foreground"
+              className="label-mono whitespace-nowrap text-[10px] tracking-[0.12em] text-muted-foreground transition-colors hover:text-foreground"
             >
               {link.label}
             </a>
